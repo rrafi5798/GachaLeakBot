@@ -26,7 +26,11 @@ When new, relevant data is found, it is formatted and written to Google Sheets. 
 
 - Python, local development uses Python 3.10+
 - Packages in `requirements.txt`: `requests`, `gspread`, `google-auth`, and `schedule`
-- A Google Cloud Platform (GCP) project with the Google Sheets API and Google Drive API enabled (free to create)  https://developers.google.com/workspace/guides/create-project
+- A Google Cloud Platform (GCP) project with the Google Sheets API and Google Drive API enabled (free to create)  
+https://developers.google.com/workspace/guides/create-project
+
+   https://support.google.com/googleapi/answer/6158841?hl=en
+
 - A GCP service account with a downloaded `service_account.json` key file (free to create)
 
 ### Installation
