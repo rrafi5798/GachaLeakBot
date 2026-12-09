@@ -1,0 +1,17 @@
+{
+    "subreddits": [
+        "Genshin_Impact_Leaks",
+        "HonkaiStarRail_leaks",
+        "WutheringWavesLeaks"
+    ],
+    "keywords": [
+        "leak", "kit", "beta", "rerun", "banner", "skin", "new", "update", "patch", "event", "character", "weapon"
+    ],
+    "post_limit": 15,
+    "google_sheet_name": "GachaLeaks",
+    "max_api_calls_before_pause": 50,
+    "pause_minutes": 5,
+    "user_agent": "linux:GachaLeakBot:v1.0 (by u/gachaboy2125)",
+    "run_interval_minutes": 30,
+    "demo_mode": true
+}
